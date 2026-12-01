@@ -7,9 +7,9 @@ st.set_page_config(
     layout="wide"
 )
 
-ROOT = Path(__file__).resolve().parent
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DATA_FILE = (
-    ROOT / "processed" / "forecasting_outputs"
+    PROJECT_ROOT / "data" / "processed" / "forecasting_outputs"
     / "multi_horizon_experiment"
     / "2025_predictions_by_horizon.csv"
 )
